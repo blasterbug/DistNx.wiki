@@ -13,14 +13,14 @@ I2C protocol as _repeat start_.
 
 ### Features
 
-  [x] LSB distance (long distance)
-  [x] LSB voltage
-  [x] MSB distance (medium distance)
-  [x] MSD voltage
-  [ ] Get sensors data
-  [ ] Calibration
-  [ ] Change I2C Bus address
-  [ ] Switch off/on sensor
+ - [x] LSB distance (long distance)
+ - [x] LSB voltage
+ - [x] MSB distance (medium distance)
+ - [x] MSD voltage
+ - [ ] Get sensors data
+ - [ ] Calibration
+ - [ ] Change I2C Bus address
+ - [ ] Switch off/on sensor
 
 ### Installation (Unix like systems)
 
