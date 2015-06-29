@@ -36,7 +36,7 @@ libraries menu.
 ### Example
 
 Here is an exemple of the minimal code to use the sensor. The programme display
-every second the measured distance.
+every second the measured long distance.
 
 ```arduino
 // import libraries
@@ -47,23 +47,23 @@ int distance;
 
 void setup()
 {
-    Serial.begin( 9600 );
-    I2c.begin();
+  // start serial communication
+  Serial.begin( 9600 );
+  // join I2C bus
+  I2c.begin();
 }
 
 void loop()
 {
-    // get distance
-    get_long_distance( &distance );
-    // display distance
-    Serial.print( F("Distance = ") );
-    Serial.print( distance );
-    Serial.println( F(" cm") );
-    // wait a second
-    delay( 1000 );
+  // get long distance
+  get_long_distance( &distance );
+  // display distance
+  Serial.print( F("long distance = ") );
+  Serial.println( distance );
+  // wait 1 second
+  delay( 1000 );
 }
 ```
- 
 
 [Dist-Nx sensors]: http://www.mindsensors.com/index.php?module=pagemaster&PAGE_user_op=view_page&PAGE_id=73
 [Arduino I2C master library]: http://dsscircuits.com/articles/arduino-i2c-master-library
