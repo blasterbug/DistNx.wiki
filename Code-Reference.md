@@ -15,6 +15,18 @@ Set ADPA mode off. By default the ADPA mode is off.
 
 #####  `void enable_adpa()`
 Set ADPA mode on.
+ 
+#####  `void dist_nx_soft_version( char* sv )`
+Get software version.
+`sv` is Software version, should at least be 9 char long.
+
+#####  `void dist_nx_vendor_id( char* vendor_id )`
+Get Vendor ID. 
+`vendor_id` is the Vendor ID, should at least be 9 char long.
+
+#####  `void dist_nx_device_id( char* device_id )`
+Get device ID.
+`device_id` is the device ID, should at least be 9 char long.
 
 #####  `void get_long_distance( int* distance )`
 Ask for long distance from DIST-Nx. Longue distance values from 30 to 140 cm (with highest precision in zone 40 cm to 90 cm).  
