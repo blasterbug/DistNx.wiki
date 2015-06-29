@@ -1,4 +1,6 @@
-Find here the callable functions and macros define in the header files.
+# Code Reference
+
+Find here the callable functions and macros defined in the header file.
 
 ## Function Documentation
 
