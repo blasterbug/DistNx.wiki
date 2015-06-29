@@ -5,7 +5,16 @@ Find here the callable functions and macros defined in the header file.
 ## Function Documentation
 
 #####  `void init_distnx()`
-Switch on DIST-Nx sensor. By default, the sensor is on. You should wait 40ms after that.
+Switch on DIST-Nx sensor. By default, the sensor is on. You should wait at least 40ms after that.
+
+#####  `void switch_off_distnx()`
+Switch off DIST-Nx.
+
+#####  `void disable_adpa()`
+Set ADPA mode off. By default the ADPA mode is off.
+
+#####  `void enable_adpa()`
+Set ADPA mode on.
 
 #####  `void get_long_distance( int* distance )`
 Ask for long distance from DIST-Nx. Longue distance values from 30 to 140 cm (with highest precision in zone 40 cm to 90 cm).  
