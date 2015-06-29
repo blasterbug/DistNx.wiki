@@ -9,19 +9,19 @@ Switch on DIST-Nx sensor. By default, the sensor is on. You should wait 40ms aft
 
 #####  `void get_long_distance( int* distance )`
 Ask for long distance from DIST-Nx. Longue distance values from 30 to 140 cm (with highest precision in zone 40 cm to 90 cm).  
-‘distance’ is the measured  long distance.
+`distance` is the measured  long distance.
 
 #####  `void get_medium_distance( int* distance )`
 Get medium distance from DIST-Nx. Longue distance values from 10 to 80 cm (with highest precision in zone 10 cm to 40 cm).  
-‘distance’ is the measured  medium distance.
+`distance` is the measured  medium distance.
 
 #####  `void get_long_voltage( int* measure )`
 get for long voltage from DIST-Nx.  
-‘measure’ is the voltage for long distance.
+`measure` is the voltage for long distance.
 
 #####  `void get_medium_voltage( int* measure )`
 Ask for medium voltage from DIST-Nx.  
-`measure`is the voltage for medium distance.  
+`measure` is the voltage for medium distance.  
 
 ## Macros Documentation
 
