@@ -29,11 +29,11 @@ Get device ID.
 `device_id` is the device ID, should at least be 9 char long.
 
 #####  `void get_long_distance( int* distance )`
-Ask for long distance from DIST-Nx. Longue distance values from 30 to 140 cm (with highest precision in zone 40 cm to 90 cm).  
+Ask for long distance from DIST-Nx. Longue distance values from 30 to 140 cm (with highest precision in zone 40 cm to 90 cm for V2 and 30 cm to 100 cm for V3).  
 `distance` is the measured  long distance.
 
 #####  `void get_medium_distance( int* distance )`
-Get medium distance from DIST-Nx. Longue distance values from 10 to 80 cm (with highest precision in zone 10 cm to 40 cm).  
+Get medium distance from DIST-Nx. Longue distance values from 10 to 80 cm (with highest precision in zone 10 cm to 40 cm for V2 and 10 cm to 40 cm for V3).  
 `distance` is the measured  medium distance.
 
 #####  `void get_long_voltage( int* measure )`
