@@ -6,7 +6,9 @@ Dist-Nx is a Arduino library to use [Dist-Nx sensors].
 
 You need  [Arduino I2C master library] to use the library because the Wire 
 library issued with the Arduino IDE does not support the whole 
-I2C protocol, for instance *repeat start*.
+I2C protocol, for instance *repeat start*.  
+Distance registers provide Distance information in millimeters.  
+Voltage registers provide the raw voltage in milli-volts.
 
 ### Features
 
