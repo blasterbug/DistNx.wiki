@@ -16,7 +16,7 @@ Create an new distance sensor object with a custom I2C address.
 #####  `void switchOn()`
 Switch on DIST-Nx sensor. By default, the sensor is on. You should wait at least 40ms after that.
 
-#####  `void switchOff_distnx()`
+#####  `void switchOff()`
 Switch off DIST-Nx.
 
 #####  `void disableAdpa()`
