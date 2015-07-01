@@ -4,6 +4,15 @@ Find here the callable functions and macros defined in the header file.
 
 ## Function Documentation
 
+##### Constructors
+
+###### `DistNx()`
+Create an new distance sensor object with the default I2C address (0x1).
+
+###### `DistNx( uint8_t address)`
+Create an new distance sensor object with a custom I2C address.   
+`adress` the current I2C address for the sensor.
+
 #####  `void switchOn()`
 Switch on DIST-Nx sensor. By default, the sensor is on. You should wait at least 40ms after that.
 
