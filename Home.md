@@ -4,23 +4,23 @@
 
 Dist-Nx is a Arduino library to use [Dist-Nx sensors].
 
-The library is not complete, further tests are needed, currently 
-I developed the library using a DIST-Nx V2 sensor.
-
 You need  [Arduino I2C master library] to use the library because the Wire 
 library issued with the Arduino IDE does not support the whole 
 I2C protocol, for instance *repeat start*.
 
 ### Features
 
- - [x] LSB distance (long distance)
- - [x] LSB voltage
- - [x] MSB distance (medium distance)
- - [x] MSD voltage
- - [x] Get sensors data
- - [ ] Calibration
- - [ ] Change I2C Bus address
- - [x] Switch off/on sensor
+- [x] LSB distance (long distance)
+- [x] LSB voltage
+- [x] MSB distance (medium distance)
+- [x] MSD voltage
+- [x] ADPA mode
+- [x] Get sensors data
+- [x] Switch off/on sensor
+- [x] Connect to an I2C customized Address
+- [ ] Change I2C address
+- [ ] Calibration
+- [ ] Data point measures
 
 ### Installation (Unix like systems)
 
@@ -30,6 +30,7 @@ $ cd <UserDirectory>/Arduino/libraries
 $ git clone https://github.com/blasterbug/Dist-Nx.git
 ```
 
+Or if you prefer, download the zip or the last release and directly unzip it in the `Arduino/libraries` folder.   
 Now after (re)starting the Arduino IDE you shloud see Dist-Nx in Arduino 
 libraries menu.
 
@@ -43,6 +44,9 @@ every second the measured long distance.
 #include <I2C.h>
 #include <DistNx.h>
 
+// sensor object
+DistNx sensor;
+// store distance
 int distance;
 
 void setup()
@@ -56,7 +60,7 @@ void setup()
 void loop()
 {
   // get long distance
-  get_long_distance( &distance );
+  sensor.longDistance( &distance );
   // display distance
   Serial.print( F("long distance = ") );
   Serial.println( distance );
