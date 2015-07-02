@@ -17,3 +17,5 @@ NXT uses RJ12 wires made like this :
 
 Connect the red or the black wire to Arduino ground pin, the yellow to a SCL pin 
 and the blue one to a SDA pin.
+
+The Analog wire is not use with the DIST-Nx sensors.
