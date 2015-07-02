@@ -35,13 +35,13 @@ Device ID in a String.
 ##### `void disableAdpa()`
 
 Disable ADPA mode.   
-See [[About ADPA|internal-ref]].
+See [[About ADPA|About-ADPA]].
 
 
 ##### 'void enableAdpa()`
 
 Enable ADPA mode.   
-See [[About ADPA|internal-ref]].
+See [[About ADPA|About-ADPA]].
 
 ##### `int longDistance()`	
 
