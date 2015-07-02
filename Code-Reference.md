@@ -40,13 +40,13 @@ Get Vendor ID in a String.
 Get device ID in a String.
 
 #####  `int longDistance()`
-Ask for long distance from DIST-Nx. Longue distance values from 30 to 140 cm (with highest precision in zone 40 cm to 90 cm for V2 and 30 cm to 100 cm for V3).  
+Get long distance (in millimetres) from DIST-Nx. Long distance values from 30 to 140 cm (with highest precision in zone 40 cm to 90 cm for V2 and 30 cm to 100 cm for V3).  
 
 #####  `int mediumDistance()`
-Get medium distance from DIST-Nx. Longue distance values from 10 to 80 cm (with highest precision in zone 10 cm to 40 cm for V2 and 10 cm to 40 cm for V3). 
+Get medium distance (in millimetres) from DIST-Nx. Medium distance values from 10 to 80 cm (with highest precision in zone 10 cm to 40 cm for V2 and 10 cm to 40 cm for V3). 
 
 #####  `int longVoltage()`
-Get for long voltage from DIST-Nx.
+Get long distance voltage from DIST-Nx (in millivolts).
 
 #####  `int mediumVoltage()`
-Ask for medium voltage from DIST-Nx.
+Get medium distance voltage from DIST-Nx (in millivolts).
