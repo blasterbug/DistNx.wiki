@@ -76,7 +76,7 @@ Voltage for medium distance in millivolts.
 #### `void setAddress( const uint8_t new_address )`
 
 Set a custom I2C address for the sensor.   
-**Be carefuul !** This new address is effective immediately. Please note down your address carefully for future reference.
+**Be careful !** This new address is effective immediately. Please note down your address carefully for future reference.
 
 ###### Parameters
 `new_address`is the new I2C address for the sensor.
