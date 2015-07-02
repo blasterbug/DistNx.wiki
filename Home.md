@@ -8,7 +8,8 @@ You need  [Arduino I2C master library] to use the library because the Wire
 library issued with the Arduino IDE does not support the whole 
 I2C protocol, for instance *repeat start*.  
 Distance registers provide Distance information in millimeters.  
-Voltage registers provide the raw voltage in milli-volts.
+Voltage registers provide the raw voltage in milli-volts.   
+The library tries to respect [Arduino library guidelines].
 
 ### Features
 
@@ -34,7 +35,8 @@ $ git clone https://github.com/blasterbug/Dist-Nx.git
 
 Or if you prefer, download the zip (of the last release) and directly unzip it in the `Arduino/libraries` folder.   
 Now after (re)starting the Arduino IDE you should see Dist-Nx in Arduino 
-libraries menu. Two exemples are provided with the library.
+libraries menu. Two exemples are provided with the library.   
+Get more details on [Arduino libraries installation guide].
 
 ### Example
 
@@ -72,6 +74,7 @@ void loop()
 ```
 
 [Dist-Nx sensors]: http://www.mindsensors.com/index.php?module=pagemaster&PAGE_user_op=view_page&PAGE_id=73
+[Arduino library guidelines]: https://www.arduino.cc/en/Hacking/LibraryTutorial
 [Arduino I2C master library]: http://dsscircuits.com/articles/arduino-i2c-master-library
- 
+[Arduino libraries installation guide]: https://www.arduino.cc/en/Guide/Libraries#toc4
 
