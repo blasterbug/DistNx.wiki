@@ -4,22 +4,22 @@ Find here the callable functions and macros defined in the header file.
 
 ## Detailed Description
 
-DIST-Nx class to encapsulate sensor behavior
+DIST-Nx class to encapsulate sensor behaviour.
 
 
 ### Constructor & Destructor Documentation
 
 ##### `DistNx()` 	
 
-Create a new sensor object with the dafult I2C address(0x1)
+Create a new sensor object with the dafult I2C address (`0x1`)
 
 
 ##### `DistNx( const uint8_t address )`
 
-Use a new distance sensor with a custom I2C address
+Use a new distance sensor with a custom I2C address.
 
 ###### Parameters
-`address` custom I2C address for the new sensor
+`address` custom I2C address for the sensor.
 
 
 ### Member Function Documentation
@@ -29,7 +29,7 @@ Use a new distance sensor with a custom I2C address
 Get device ID
 
 ###### Returns
-Device ID in a String 
+Device ID in a String.
 
 
 ##### `void disableAdpa()`
@@ -53,7 +53,7 @@ Long distance in millimeters.
 
 ##### `int longVoltage()` 	
 
-Get long distance voltage from DIST-Nx
+Get long distance voltage from DIST-Nx.
 
 ###### Returns
 Voltage for long distance in millivolts. 
@@ -68,7 +68,7 @@ Medium distance in millimeters.
 
 ##### `int mediumVoltage()`
 
-Ask for medium distance voltage from DIST-Nx
+Ask for medium distance voltage from DIST-Nx.
 
 ###### Returns
 Voltage for medium distance in millivolts.
@@ -88,7 +88,7 @@ I2C addresses are 7 bits long. So you can set addresses from `0x1` (1) to `0x7F`
 Get software version in a String.
 
 ###### Returns
-Software version in a String 
+Software version in a String.
 
 ##### `void switchOff()`
 
@@ -100,7 +100,7 @@ Switch on DIST-Nx sensor (by default, the sensor is on).  You should wait 40ms a
 
 ##### `String vendorId()` 	
 
-Get Vendor ID
+Get Vendor ID in a String.
 
 ###### Returns
 Vendor ID in a String.
