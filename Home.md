@@ -20,7 +20,7 @@ Voltage registers provide the raw voltage in milli-volts.
 - [x] Get sensors data
 - [x] Switch off/on sensor
 - [x] Connect to an I2C customized Address
-- [ ] Change I2C address
+- [x] Change I2C address
 - [ ] Calibration
 - [ ] Data point measures
 
