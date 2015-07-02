@@ -9,7 +9,7 @@ Find here the callable functions and macros defined in the header file.
 ###### `DistNx()`
 Create an new distance sensor object with the default I2C address (0x1).
 
-###### `DistNx( uint8_t address)`
+###### `DistNx( const uint8_t address)`
 Create an new distance sensor object with a custom I2C address.   
 `adress` the current I2C address for the sensor.
 
@@ -25,35 +25,28 @@ Set ADPA mode off. By default the ADPA mode is off.
 #####  `void enableAdpa()`
 Set ADPA mode on.
 
-##### `void setAddress( uint8_t new_address)`
+##### `void setAddress( const uint8_t new_address)`
 Set a custom I2C address for the sensor.    
 Be careful ! You should write somewhere the new I2C address.    
 `new_address` is the new I2C address for the sensor. I2C addresses are 7 bits long. So you can set addresses from `0x1` (1) to `0x7F` (7). `0x0` is reserved to I2C master (the Arduino ).
  
-#####  `void softwareVersion( char* sv )`
-Get software version.   
-`sv` is Software version, should at least be 9 char long.
+#####  `String softwareVersion()`
+Get software version in a String.
 
-#####  `void vendorId( char* vendor_id )`
-Get Vendor ID.  
-`vendor_id` is the Vendor ID, should at least be 9 char long.
+#####  `String vendorId()`
+Get Vendor ID in a String.
 
-#####  `void deviceId( char* device_id )`
-Get device ID.   
-`device_id` is the device ID, should at least be 9 char long.
+#####  `String deviceId()`
+Get device ID in a String.
 
-#####  `void longDistance( int* distance )`
+#####  `int longDistance()`
 Ask for long distance from DIST-Nx. Longue distance values from 30 to 140 cm (with highest precision in zone 40 cm to 90 cm for V2 and 30 cm to 100 cm for V3).  
-`distance` is the measured  long distance.
 
-#####  `void mediumDistance( int* distance )`
-Get medium distance from DIST-Nx. Longue distance values from 10 to 80 cm (with highest precision in zone 10 cm to 40 cm for V2 and 10 cm to 40 cm for V3).  
-`distance` is the measured  medium distance.
+#####  `int mediumDistance()`
+Get medium distance from DIST-Nx. Longue distance values from 10 to 80 cm (with highest precision in zone 10 cm to 40 cm for V2 and 10 cm to 40 cm for V3). 
 
-#####  `void longVoltage( int* measure )`
-Get for long voltage from DIST-Nx.  
-`measure` is the voltage for long distance.
+#####  `int longVoltage()`
+Get for long voltage from DIST-Nx.
 
-#####  `void mediumVoltage( int* measure )`
-Ask for medium voltage from DIST-Nx.      
-`measure` is the voltage for medium distance.  
+#####  `int mediumVoltage()`
+Ask for medium voltage from DIST-Nx.
