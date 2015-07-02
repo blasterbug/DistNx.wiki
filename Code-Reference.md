@@ -28,7 +28,7 @@ Set ADPA mode on.
 ##### `void setAddress( uint8_t new_address)`
 Set a custom I2C address for the sensor.    
 Be careful ! You should write somewhere the new I2C address.    
-`new_address` is the new I2C address for the sensor. I2C addresses are 7 bits long. So you can set addresses from 0x1 (1) to 0x7F (7). 0x0 is reserved to I2C master (the Arduino ).
+`new_address` is the new I2C address for the sensor. I2C addresses are 7 bits long. So you can set addresses from `0x1` (1) to `0x7F` (7). `0x0` is reserved to I2C master (the Arduino ).
  
 #####  `void softwareVersion( char* sv )`
 Get software version.   
