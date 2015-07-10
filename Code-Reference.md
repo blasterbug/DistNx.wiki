@@ -28,7 +28,7 @@ Use a new distance sensor with a custom I2C address.
 
 Get device ID
 
-###### Returns
+###### Returns
 Device ID in a String.
 
 
